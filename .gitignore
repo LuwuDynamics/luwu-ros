@@ -1,0 +1,99 @@
+# ============ ROS ============
+build/
+devel/
+install/
+log/
+*.bag
+*.bag.active
+*.pgm
+*.stl
+*.vtk
+*.vtp
+*.vtu
+
+# ============ Python ============
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+*.egg
+dist/
+build/
+*.whl
+.Python
+env/
+venv/
+.venv/
+*.manifest
+*.spec
+
+# ============ C/C++ ============
+*.o
+*.obj
+*.exe
+*.dll
+*.dylib
+*.out
+*.a
+*.lib
+*.d
+*.gcda
+*.gcno
+*.gcov
+
+# ============ 镜像文件 ============
+*.img
+*.img.xz
+*.img.gz
+*.img.bz2
+*.iso
+*.qcow2
+*.vmdk
+*.raw
+
+# ============ IDE / Editor ============
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.vs/
+*.sublime-workspace
+*.sublime-project
+.project
+.classpath
+.settings/
+
+# ============ OS ============
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# ============ 其他 ============
+*.log
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+*~
+.DS_Store
+
+# ============ 文档生成 ============
+docs/_build/
+docs/_static/
+docs/_templates/
+site/
+
+# ============ Git / GitHub ============  
+*.orig
+*.patch
+*.diff
+.merge_file*
