@@ -97,3 +97,6 @@ site/
 *.patch
 *.diff
 .merge_file*
+
+# ============ 临时文件 ============
+git_remote_read.md

@@ -1,52 +1,66 @@
+# 🚀 CM5 ROS Image — All‑in‑One ROS Environment for XGO Series
 
-# 🚀 CM5 ROS Image — All-in-One ROS Environment for XGO Series
-
-> **Next-Generation Robot Operating System Image for Raspberry Pi Compute Module 5 — Purpose-Built for XGO Robotic Dogs**
+> **Next‑Generation Robot Operating System Image for Raspberry Pi Compute Module 4 / 5 — Purpose‑Built for Luwu‑OS / XGO Quadruped Robot Dogs**
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![ROS](https://img.shields.io/badge/ROS-Lyrical-blue)](https://www.ros.org/)
-[![Platform](https://img.shields.io/badge/Platform-CM5-brightgreen)](https://www.raspberrypi.com/products/compute-module-5/)
+[![Platform](https://img.shields.io/badge/Platform-CM4%2FCM5-brightgreen)](https://www.raspberrypi.com/products/compute-module-5/)
 
 > **📖 中文版请见 [README.zh.md](README.zh.md)**
 
 ---
 
+## 📥 Download
+
+> 📌 **Current Release: `luwu_os_dog v0.1`** — *First public pre‑release for quadruped robot dog*, **Early Alpha**, for evaluation only — **not production‑ready**.
+
+The system image exceeds GitHub's **2 GiB per‑file release limit**, so the GitHub asset upload is skipped and the pre‑built image is hosted on **ModelScope (魔塔社区)**:
+
+**⬇️ [Download `luwu_os_dog_0.1.img.tar.gz`](https://modelscope.cn/api/v1/datasets/wjjook/luwu_ros/repo?Revision=master&FilePath=luwu_os_dog_0.1.img.tar.gz)**
+
+### 🚀 Flash & First Boot
+1. Download and extract the `tar.gz` archive to obtain the `.img` image file.
+2. Write the `.img` to an **SD card** (or eMMC) using [Raspberry Pi Imager](https://www.raspberrypi.com/software/) or [balenaEtcher](https://etcher.balena.io/).
+3. Insert the card into a **CM4 / CM5** and power on — the root filesystem **auto‑expands on first boot**.
+4. Connect to your WiFi network through the **on‑board network configuration UI**, then start developing.
+
+---
+
 ## 📋 Overview
 
-This repository hosts the **CM5 ROS Image**, a pre-configured, ready-to-flash operating system image designed specifically for running ROS (Robot Operating System) on the **Raspberry Pi Compute Module 5 (CM5)**, fully compatible with selected **XGO robotic dog models**.
+This repository hosts the **Luwu‑OS ROS 2 Image**, a pre‑configured, ready‑to‑flash operating system image designed for running **ROS 2** on the **Raspberry Pi Compute Module 4 / CM5**, purpose‑built for **Luwu‑OS quadruped robot dog** hardware.
+
+| Item | Value |
+|------|-------|
+| 🧱 **Base OS** | Ubuntu 26.04 LTS |
+| 🤖 **ROS** | ROS 2 Lyrical |
+| 📦 **Current Release** | `luwu_os_dog v0.1` (Early Alpha) |
 
 ### ✨ Key Features
 
 | Feature | Description |
 |---------|-------------|
-| 🐧 **Optimized OS** | Lightweight Linux system tailored for CM5, pre-tuned for real-time robotics workloads |
-| 🤖 **ROS Lyrical** | Pre-installed with the latest ROS Lyrical release |
-| 🦾 **XGO SDK Integrated** | Built-in drivers, SDKs, and control libraries for all XGO robot dog models |
-| ⚡ **Plug & Play** | Flash to CM5 eMMC, boot, and start developing — zero configuration needed |
-| 📦 **Pre-loaded Packages** | SLAM, navigation, computer vision, motion planning, and more |
-| 🔄 **Over-the-Air Updates** | OTA update support for continuous improvement |
+| 🐧 **Optimized OS** | Ubuntu 26.04 LTS, tuned for robot embedded workloads |
+| 🤖 **ROS 2 Lyrical** | Pre‑installed ROS 2 Lyrical, with common ROS 2 libraries & one simple demo example |
+| 🦾 **Robot Control Stack** | Pre‑configured motor driver, GPIO peripherals, RL training sample code |
+| ⚡ **Plug & Play** | Flash to SD / eMMC, power‑on, root filesystem auto‑expand on first boot |
+| 📦 **Pre‑loaded Packages** | Basic robot‑related ROS 2 dependencies, ONNX Runtime, OpenCV |
+| 📡 **Built‑in Network UI** | On‑board WiFi configuration UI after boot |
 
-> **🚧 Status: Coming Soon**
->
-> This repository is currently under active development. The first public release is being prepared. Star and watch this repo to get notified!
+> ⚠️ **Not available in v0.1:** Over‑the‑air (OTA) updates, the full SLAM stack, and MoveIt2 (motion planning) are planned for future releases.
 
 ---
 
 ## 📦 Supported Devices
 
-This image is designed to be compatible with the following **XGO series robotic dog models**:
+This image targets hardware running **Luwu‑OS quadruped robot dog**:
 
-### 🐕 XGO Series
+### 🐕 Hardware Platform
 
-| Model | Notes |
-|-------|-------|
-| **XGO Lite3** | Lightweight 12DOF robot dog |
-| **XGO Mini2S** | Compact 12DOF robot dog |
-| **Mini2SW** | Compact 12DOF wheeled robot dog |
+- Raspberry Pi Compute Module 4 (CM4)
+- Raspberry Pi Compute Module 5 (CM5)
 
-### 🔌 Compatibility Layer
-
-All supported models leverage a unified abstraction layer, making it easy to write code that works across different XGO variants with minimal modification.
+> Unified hardware abstraction layer — supports Luwu‑OS robot dog peripherals (motor, IMU, camera, SPI‑LCD, etc.).
 
 ---
 
@@ -56,53 +70,41 @@ All supported models leverage a unified abstraction layer, making it easy to wri
 
 | Component | Version / Detail |
 |-----------|-----------------|
-| **Base OS** | Ubuntu 26.04 LTS (Lyrical) |
-| **ROS** | Lyrical |
-| **Kernel** | Real-time patched Linux kernel (PREEMPT_RT) |
+| **Base OS** | Ubuntu 26.04 LTS |
+| **ROS** | ROS 2 Lyrical |
 | **Python** | 3.10+ |
 | **GPU Support** | VideoCore VII Vulkan / OpenGL ES 3.1 |
 
-### 📦 Pre-installed Packages (Partial)
+### 📦 Pre‑installed Packages (v0.1, partial)
 
-```
-- SLAM Toolbox / Cartographer / Gmapping
-- Nav2 (ROS 2 Navigation Stack)
-- MoveIt2
+- ROS 2 Lyrical core, common ROS 2 libraries & tooling
+- Motor / servo driver & GPIO peripheral support
+- Simple ROS 2 demo package (bring‑up example)
+- Reinforcement‑learning (RL) training sample code
+- ONNX Runtime
 - OpenCV + cv_bridge
-- TensorFlow Lite / ONNX Runtime
-- Depth camera drivers (Intel RealSense / OAK-D)
-- LiDAR support (RPLIDAR, YDLIDAR, etc.)
-- XGO Control SDK + ROS Wrappers
-- WebSocket bridge for remote control
-- ... and more
-```
+- On‑board WiFi / network configuration UI
 
 ---
 
-## 🚀 Getting Started (Coming Soon)
+## 🗺️ Roadmap
 
-Detailed flashing and setup instructions will be provided upon release.
+- **OTA updates** — coming in a later version
+- **Full SLAM stack** — coming in a later version
+- **MoveIt2 (motion planning)** — coming in a later version
+- **Stable release** — after community feedback on the alpha
 
-```bash
-# Example flash command (via rpiboot)
-# Detailed guide will be available at launch
-```
+---
 
 ## 🤝 Contributing
 
-We welcome contributions! Whether it's bug reports, feature requests, or code contributions — check out our guidelines (coming soon).
+Bug reports and feature requests are welcome — please open an issue on [GitHub Issues](https://github.com/LuwuDynamics/luwu-ros/issues).
 
 ---
 
 ## 📄 License
 
-Distributed under the **MIT License**. See [LICENSE](LICENSE) for more information.
-
----
-
-## 📬 Contact & Community
-
-- **GitHub Issues** — Bug reports & feature requests
+Distributed under the **MIT License**.
 
 ---
 
