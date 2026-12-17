@@ -6,8 +6,8 @@ All notable changes to the **Luwu‑OS CM5 ROS 2 Image** (`LuwuDynamics/luwu-ros
 
 ## [v0.2] — 2026-12-17
 
-**Image Artifact**: `luwu-cm5-release.img.xz` (`2,353,526,552` bytes / `2.19 GiB`; shrunk raw size `8.50 GiB`)  
-**SHA256**: `0d516c5ae9fd15e316604c328fe628abc550dc17713327e043d8181309db22d2`
+**Image Artifact**: [`luwu-cm5-release.img.xz`](https://modelscope.cn/api/v1/datasets/harr11tyy/luwu_ros/repo?Revision=master&FilePath=luwu-cm5-release.img.xz) (`2,353,526,552` bytes / `2.19 GiB`; shrunk raw size `8.50 GiB`)  
+**SHA256**: `0d516c5ae9fd15e316604c328fe628abc550dc17713327e043d8181309db22d2` ([`.sha256`](https://modelscope.cn/api/v1/datasets/harr11tyy/luwu_ros/repo?Revision=master&FilePath=luwu-cm5-release.img.xz.sha256))
 
 ### Added
 - **Unified `KEYS_FIFO` bridge (`libs/ui/keys_fifo.py`)**: Shared non‑blocking `O_RDWR | O_NONBLOCK` helper with stale‑key drain and clean teardown, wired into all 19 Luwu‑OS apps (including `radar`, `perform`, `rc_mode`, `hotspot`, `group_perform`, `ai`, `ball_catch`, `ball_track`, `gesture`, `demo_page`).

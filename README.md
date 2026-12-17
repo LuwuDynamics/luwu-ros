@@ -20,7 +20,7 @@ Because the compressed image (**2.19 GiB**) exceeds GitHub Releases' **2 GiB per
 
 | Version | File | Size (Compressed / Raw) | SHA256 | Download |
 |---|---|---|---|---|
-| **v0.2 (Latest)** | `luwu-cm5-release.img.xz` | 2.19 GiB / 8.50 GiB | `0d516c5a...db22d2` ([SHA256SUMS.txt](SHA256SUMS.txt)) | [ModelScope `wjjook/luwu_ros`](https://modelscope.cn/datasets/wjjook/luwu_ros/files) |
+| **v0.2 (Latest)** | `luwu-cm5-release.img.xz` | 2.19 GiB / 8.50 GiB | `0d516c5a...db22d2` ([SHA256SUMS.txt](SHA256SUMS.txt)) | [**Direct Download**](https://modelscope.cn/api/v1/datasets/harr11tyy/luwu_ros/repo?Revision=master&FilePath=luwu-cm5-release.img.xz) · [Dataset Page](https://modelscope.cn/datasets/harr11tyy/luwu_ros/files) |
 | v0.1 (Legacy Alpha) | `luwu_os_dog_0.1.img.tar.gz` | — | — | [Direct Download](https://modelscope.cn/api/v1/datasets/wjjook/luwu_ros/repo?Revision=master&FilePath=luwu_os_dog_0.1.img.tar.gz) |
 
 ### Verify Checksum

@@ -20,7 +20,7 @@
 
 | 版本 | 文件名 | 大小（压缩 / 解压后） | SHA256 | 下载地址 |
 |---|---|---|---|---|
-| **v0.2（最新）** | `luwu-cm5-release.img.xz` | 2.19 GiB / 8.50 GiB | `0d516c5a...db22d2`（见 [SHA256SUMS.txt](SHA256SUMS.txt)） | [魔搭社区 `wjjook/luwu_ros`](https://modelscope.cn/datasets/wjjook/luwu_ros/files) |
+| **v0.2（最新）** | `luwu-cm5-release.img.xz` | 2.19 GiB / 8.50 GiB | `0d516c5a...db22d2`（见 [SHA256SUMS.txt](SHA256SUMS.txt)） | [**一键直链下载**](https://modelscope.cn/api/v1/datasets/harr11tyy/luwu_ros/repo?Revision=master&FilePath=luwu-cm5-release.img.xz) · [数据集页面](https://modelscope.cn/datasets/harr11tyy/luwu_ros/files) |
 | v0.1（历史 Alpha） | `luwu_os_dog_0.1.img.tar.gz` | — | — | [直接下载](https://modelscope.cn/api/v1/datasets/wjjook/luwu_ros/repo?Revision=master&FilePath=luwu_os_dog_0.1.img.tar.gz) |
 
 ### 校验文件完整性
